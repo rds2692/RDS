@@ -40,7 +40,8 @@ const {
 } = Astro.props;
 const siteUrl = Astro.site?.href.replace(/\/$/, '');
 const canonical = siteUrl ? new URL(Astro.url.pathname, `${siteUrl}/`).href : undefined;
-const googleSiteVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION;
+const googleSiteVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION
+  || 'U2hgkWMHt4dlo1Pf-zm8Wt1Z_mGkKwBxQt8Ntze5kVw';
 const gaMeasurementId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID;
 const pathParts = Astro.url.pathname.split('/').filter(Boolean);
 const socialImageSlug = pathParts.length > 0 && pathParts[0] !== '404.html'

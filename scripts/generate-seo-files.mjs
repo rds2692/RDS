@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 
 const projectRoot = path.dirname(fileURLToPath(import.meta.url));
 const dist = path.join(projectRoot, '..', 'dist');
-const siteValue = process.env.SITE_URL ?? 'https://rangel.design';
+const siteValue = process.env.SITE_URL ?? 'https://www.rdesigns.cl';
 
 if (!siteValue) {
   console.warn('SITE_URL no está configurado. Se omiten canonical absolutos y sitemap hasta que se defina el dominio de producción.');
@@ -35,7 +35,11 @@ async function htmlFiles(directory) {
 const urls = [];
 for (const file of await htmlFiles(dist)) {
   const relative = path.relative(dist, file).split(path.sep).join('/');
-  if (relative === '404.html' || relative.endsWith('/404.html')) continue;
+  if (
+    relative === '404.html'
+    || relative.endsWith('/404.html')
+    || /^google[a-z0-9]+\.html$/i.test(relative)
+  ) continue;
   const html = await readFile(file, 'utf8');
   if (/<meta\s+name=["']robots["']\s+content=["'][^"']*noindex/i.test(html)) continue;
   const route = relative === 'index.html'
