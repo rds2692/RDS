@@ -3631,3 +3631,81 @@ a.process-card:hover,
 .method-step {
   grid-template-columns: minmax(0, 1fr) 2.5rem;
 }
+
+/* Alignment corrections for centered calls to action and FAQ navigation. */
+.monthly-heading {
+  text-align: center;
+}
+
+.monthly-heading > div {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.monthly-heading .section-intro {
+  width: min(100%, 720px);
+  margin: 0 auto 1.5rem;
+  text-align: center;
+}
+
+.monthly-heading .button {
+  margin-inline: auto;
+}
+
+.section-heading > .section-intro,
+.section-heading > div > .section-intro {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.blog-index-top,
+.blog-category-title {
+  justify-content: center;
+  text-align: center;
+}
+
+.blog-category-title h2 {
+  margin-inline: auto;
+}
+
+.faq-group {
+  grid-template-columns: minmax(250px, .46fr) minmax(0, 1fr);
+}
+
+.faq-group-heading h2 {
+  margin-inline: auto;
+  font-size: clamp(2rem, 3.4vw, 3.5rem);
+  text-align: center;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.faq-help {
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.faq-help > div {
+  margin-inline: auto;
+}
+
+.faq-help p:not(.eyebrow) {
+  margin-inline: auto;
+}
+
+.faq-help .button {
+  margin-inline: auto;
+}
+
+.principles-grid > * > span:first-child {
+  display: none !important;
+}
+
+@media (max-width: 760px) {
+  .faq-group {
+    grid-template-columns: 1fr;
+  }
+}

@@ -107,7 +107,7 @@ const pageSchemas = (Array.isArray(schema) ? schema : [schema]).map((item) => ({
 }));
 const organizationId = siteUrl ? `${siteUrl}/#organization` : '/#organization';
 const personId = siteUrl ? `${siteUrl}/#${FOUNDER_NAME.toLowerCase().replaceAll(' ', '-')}` : `/#${FOUNDER_NAME.toLowerCase().replaceAll(' ', '-')}`;
-const founderImage = siteUrl ? new URL('/images/armando/expresion-07.webp', siteUrl).href : '/images/armando/expresion-07.webp';
+const founderImage = siteUrl ? new URL('/images/armando/expresion-07-transparent.webp', siteUrl).href : '/images/armando/expresion-07-transparent.webp';
 const personSchema = {
   '@context': 'https://schema.org',
   '@type': 'Person',
