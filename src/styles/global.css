@@ -656,24 +656,30 @@ h3 { font-size: clamp(1.45rem, 2vw, 2rem); line-height: 1.05; }
 
 /* RDS poster system — illustration palette with coral and lime accents */
 :root {
-  --paper: #f6f1e6;
-  --ink: #252321;
-  --violet: #56504b;
-  --blue: #252321;
-  --blue-deep: #151412;
-  --red: #db6753;
-  --orange: #edc6a4;
-  --mint: #c7d8bf;
-  --lilac: #ecd4ca;
-  --yellow: #f2d9ae;
-  --cream: #eadfd2;
-  --sand: #f2dec5;
-  --beige: #efe0c8;
-  --blush: #f0d7cd;
-  --surface: #fcf8f1;
-  --lime: #d8ff61;
-  --line: 0;
-  --shadow-hard: none;
+  --brand-blue: #0248e6;
+  --brand-orange: #f65e12;
+  --brand-ink: #111217;
+  --brand-cream: #f6ede1;
+  --brand-cream-deep: #e8dccd;
+  --brand-blue-soft: #dbe5ff;
+  --paper: var(--brand-cream);
+  --ink: var(--brand-ink);
+  --violet: var(--brand-blue);
+  --blue: var(--brand-blue);
+  --blue-deep: #082d9f;
+  --red: var(--brand-orange);
+  --orange: var(--brand-orange);
+  --mint: var(--brand-cream-deep);
+  --lilac: var(--brand-blue-soft);
+  --yellow: #efe3d5;
+  --cream: #ece2d5;
+  --sand: #e8dccf;
+  --beige: var(--brand-cream);
+  --blush: #f9e4d8;
+  --surface: #fffaf4;
+  --lime: var(--brand-cream);
+  --line: 1px solid var(--ink);
+  --shadow-hard: 6px 6px 0 var(--ink);
   --radius: 0;
 }
 
@@ -3707,5 +3713,535 @@ a.process-card:hover,
 @media (max-width: 760px) {
   .faq-group {
     grid-template-columns: 1fr;
+  }
+}
+
+/* RDS 2026 branding: editorial blue, signal orange and warm paper. */
+html,
+body,
+.site-shell {
+  background: var(--paper);
+}
+
+body {
+  color: var(--ink);
+}
+
+::selection {
+  background: var(--blue);
+  color: white;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline-color: var(--orange);
+}
+
+h2 span {
+  color: var(--blue);
+}
+
+.status-dot {
+  background: var(--orange);
+  box-shadow: 0 0 0 4px rgb(246 94 18 / 14%);
+}
+
+.button-primary,
+.button-red {
+  background: var(--blue);
+  color: white;
+}
+
+.button-primary:hover,
+.button-red:hover {
+  background: var(--blue-deep);
+}
+
+.button-ink {
+  background: var(--ink);
+  color: white;
+}
+
+.button-paper {
+  background: white;
+  color: var(--ink);
+}
+
+.text-link:hover {
+  color: var(--blue);
+}
+
+.text-link-light,
+.text-link-light:hover {
+  color: var(--brand-cream);
+}
+
+/* Navigation */
+.site-header {
+  color: var(--ink);
+  border-bottom: 1px solid var(--ink);
+  background: rgb(246 237 225 / 94%);
+  backdrop-filter: blur(16px);
+}
+
+.brand {
+  color: var(--ink);
+}
+
+.brand-mark {
+  position: relative;
+  display: inline-block;
+  isolation: isolate;
+  padding-right: .08em;
+  color: var(--ink);
+}
+
+.brand-mark::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: -.08em;
+  bottom: .02em;
+  width: .5em;
+  height: .72em;
+  background: var(--blue);
+  clip-path: polygon(46% 0, 100% 0, 57% 100%, 0 100%);
+}
+
+.registered {
+  color: var(--ink);
+}
+
+.brand-name {
+  color: #5d574f;
+}
+
+.primary-nav a:not(.nav-cta) {
+  color: var(--ink);
+}
+
+.primary-nav a:not(.nav-cta):hover,
+.primary-nav a[aria-current="page"] {
+  color: var(--blue);
+}
+
+.nav-cta {
+  border: 0;
+  background: var(--blue);
+  color: white;
+}
+
+.nav-cta:hover {
+  background: var(--blue-deep);
+}
+
+.menu-toggle {
+  border-color: rgb(17 18 23 / 36%);
+  color: var(--ink);
+}
+
+/* Interior heroes */
+.directory-hero,
+.service-hero,
+.blog-index-hero,
+.contact-page,
+.pricing-hero,
+.studio-hero,
+.local-hero,
+.projects-hero,
+.local-area-hero,
+.local-hub-hero {
+  position: relative;
+  overflow: hidden;
+  background: var(--blue);
+  color: white;
+  isolation: isolate;
+}
+
+.directory-hero::before,
+.service-hero::before,
+.blog-index-hero::before,
+.contact-page::before,
+.pricing-hero::before,
+.studio-hero::before,
+.local-hero::before,
+.projects-hero::before,
+.local-area-hero::before,
+.local-hub-hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: clamp(1rem, 5vw, 5rem);
+  bottom: clamp(1.1rem, 3vw, 6rem);
+  width: clamp(84px, 12vw, 160px);
+  height: clamp(72px, 10vw, 128px);
+  background-image: radial-gradient(white 1.5px, transparent 1.5px);
+  background-size: 13px 13px;
+  opacity: .24;
+  pointer-events: none;
+}
+
+.directory-hero::after,
+.service-hero::after,
+.blog-index-hero::after,
+.contact-page::after,
+.pricing-hero::after,
+.studio-hero::after,
+.local-hero::after,
+.projects-hero::after,
+.local-area-hero::after,
+.local-hub-hero::after {
+  content: "✳";
+  position: absolute;
+  z-index: -1;
+  top: clamp(2rem, 6vw, 6rem);
+  right: clamp(1rem, 5vw, 6rem);
+  color: var(--orange);
+  font-size: clamp(4rem, 10vw, 10rem);
+  font-weight: 900;
+  line-height: .7;
+  transform: rotate(11deg);
+  pointer-events: none;
+}
+
+.directory-hero h1 span,
+.service-hero h1 span,
+.blog-index-hero h1 span,
+.contact-page h1 span {
+  color: var(--brand-cream);
+}
+
+.service-hero-art {
+  background: var(--brand-cream);
+  color: var(--ink);
+}
+
+.service-hero-art::before {
+  background: var(--orange);
+  box-shadow: -18px -8px 0 var(--brand-blue-soft), -34px -16px 0 white;
+}
+
+.service-hero-shape {
+  color: var(--blue);
+}
+
+.service-hero-word {
+  background: var(--orange);
+  color: var(--ink);
+}
+
+/* Cards, editorial blocks and links */
+.service-card,
+.discipline-card,
+.path-card,
+.method-step,
+.blog-card-link,
+.price-detail-card,
+.pricing-card,
+.local-pack-card,
+.local-directory-grid a,
+.related-link-grid a,
+.nearby-area-grid a,
+.local-service-list a {
+  border-radius: 0;
+}
+
+.service-card {
+  border-top: 6px solid var(--ink);
+}
+
+.card-violet {
+  background: var(--blue);
+  color: white;
+}
+
+.card-orange {
+  background: var(--orange);
+  color: var(--ink);
+}
+
+.card-mint {
+  background: var(--brand-cream-deep);
+  color: var(--ink);
+}
+
+.card-visual {
+  border: 1px solid currentColor;
+  background: rgb(255 255 255 / 10%);
+}
+
+.card-orange .card-visual,
+.card-mint .card-visual {
+  background: rgb(255 255 255 / 24%);
+}
+
+.services-section,
+.method-section,
+.project-teaser,
+.price-teaser,
+.blog-index,
+.faq-page-content {
+  background: var(--paper);
+}
+
+.business-paths,
+.home-faq-section,
+.local-directory-section,
+.local-area-directory,
+.related-links-section {
+  background: var(--brand-blue-soft);
+}
+
+.blog-section,
+.related-section {
+  background: var(--brand-cream-deep);
+}
+
+.path-new,
+.method-step:nth-child(1),
+.process-card:nth-child(2),
+.principles-grid article:nth-child(2) {
+  background: var(--brand-cream-deep);
+}
+
+.path-existing,
+.method-step:nth-child(3),
+.principles-grid article:nth-child(3) {
+  background: var(--brand-blue-soft);
+}
+
+.method-step:nth-child(2),
+.deliverables-section,
+.local-quality,
+.faq-help {
+  background: var(--blue);
+  color: white;
+}
+
+.method-step:nth-child(4) {
+  background: var(--orange);
+  color: var(--ink);
+}
+
+.method-step:nth-child(4) p {
+  color: var(--ink);
+}
+
+.audit-strip,
+.service-note,
+.blog-prompt,
+.projects-empty,
+.protocol-band,
+.contact-prompt,
+.local-checklist,
+.faq-intro-note {
+  border: 1px solid var(--ink);
+  background: var(--brand-cream-deep);
+}
+
+.project-teaser-art,
+.case-art,
+.manifesto-art {
+  background: var(--orange);
+  color: var(--ink);
+}
+
+.project-teaser-art::before,
+.case-art::before {
+  background: var(--blue);
+}
+
+.project-teaser-art > b,
+.case-art > b {
+  border: 1px solid var(--ink);
+  background: var(--brand-cream);
+  color: var(--ink);
+}
+
+/* Commercial conditions stay left-aligned as a readable editorial block. */
+.terms-section > div:first-child {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.terms-section > div:first-child > .eyebrow {
+  justify-content: flex-start;
+}
+
+.terms-section > div:first-child > h2,
+.terms-section > div:first-child > p {
+  margin-inline: 0;
+  text-align: left;
+}
+
+.price-detail-card,
+.pricing-card,
+.local-pack-card {
+  border: 1px solid var(--ink);
+  border-top: 6px solid var(--blue);
+  background: white;
+}
+
+.price-featured {
+  border-top-color: var(--orange);
+  background: #fff5ee;
+}
+
+.price-tone-lilac,
+.price-tone-paper {
+  --price-accent: var(--blue);
+  --price-tint: #f0f4ff;
+}
+
+.price-tone-orange {
+  --price-accent: var(--orange);
+  --price-tint: #fff4ec;
+}
+
+.price-tone-mint {
+  --price-accent: var(--ink);
+  --price-tint: var(--brand-cream);
+}
+
+.related-link-grid a:nth-child(2) {
+  border-color: var(--orange);
+  background: #fff2ea;
+}
+
+.related-link-grid a:nth-child(3) {
+  border-color: var(--blue);
+  background: #edf2ff;
+}
+
+.local-service-list a:nth-child(2),
+.local-service-list a:nth-child(4) {
+  border-color: var(--orange);
+  background: #fff2ea;
+}
+
+.local-area-panel {
+  background: var(--brand-cream);
+  box-shadow: 12px 12px 0 rgb(17 18 23 / 38%);
+}
+
+.local-area-coverage {
+  background: var(--brand-cream-deep);
+}
+
+/* Calls to action and footer */
+.contact-band {
+  position: relative;
+  background: var(--blue);
+}
+
+.contact-band::before {
+  content: "";
+  position: absolute;
+  top: 13%;
+  left: 6%;
+  width: clamp(58px, 9vw, 110px);
+  height: clamp(58px, 9vw, 110px);
+  border: 2px solid rgb(255 255 255 / 40%);
+  transform: rotate(18deg);
+}
+
+.contact-band h2,
+.deliverables-section h2,
+.local-quality h2,
+.faq-help h2 {
+  color: white;
+}
+
+.contact-band h2 span,
+.deliverables-section h2 span,
+.local-quality h2 span,
+.faq-help h2 span {
+  color: var(--brand-cream);
+}
+
+.contact-spark {
+  color: var(--orange);
+}
+
+.site-footer {
+  border-top: 5px solid var(--blue);
+  background: var(--ink);
+  color: var(--brand-cream);
+}
+
+.site-footer .brand-mark,
+.site-footer .brand-name {
+  color: white;
+}
+
+.site-footer .brand-mark::before {
+  background: var(--blue);
+}
+
+.footer-signoff > p {
+  color: rgb(246 237 225 / 66%);
+}
+
+.site-footer h2 {
+  color: var(--orange);
+}
+
+.footer-links a {
+  color: rgb(246 237 225 / 76%);
+}
+
+.footer-links a:hover,
+.footer-bottom a:hover {
+  color: var(--brand-cream);
+}
+
+.footer-links .footer-email {
+  color: white;
+}
+
+.footer-bottom {
+  border-top-color: rgb(246 237 225 / 20%);
+  color: rgb(246 237 225 / 52%);
+}
+
+@media (max-width: 760px) {
+  .primary-nav {
+    border-bottom: 1px solid var(--ink);
+    background: var(--paper);
+  }
+
+  .primary-nav a:not(.nav-cta) {
+    border-bottom: 1px solid rgb(17 18 23 / 12%);
+    color: var(--ink);
+  }
+
+  .directory-hero::after,
+  .service-hero::after,
+  .blog-index-hero::after,
+  .contact-page::after,
+  .pricing-hero::after,
+  .studio-hero::after,
+  .local-hero::after,
+  .projects-hero::after,
+  .local-area-hero::after,
+  .local-hub-hero::after {
+    top: auto;
+    right: .6rem;
+    bottom: .8rem;
+    font-size: 4.4rem;
+  }
+
+  .directory-hero::before,
+  .service-hero::before,
+  .blog-index-hero::before,
+  .contact-page::before,
+  .pricing-hero::before,
+  .studio-hero::before,
+  .local-hero::before,
+  .projects-hero::before,
+  .local-area-hero::before,
+  .local-hub-hero::before {
+    display: none;
   }
 }
