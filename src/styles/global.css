@@ -3912,6 +3912,59 @@ h2 span {
   color: var(--brand-cream);
 }
 
+.directory-hero .breadcrumbs,
+.service-hero .breadcrumbs,
+.blog-index-hero .breadcrumbs,
+.contact-page .breadcrumbs,
+.pricing-hero .breadcrumbs,
+.studio-hero .breadcrumbs,
+.local-hero .breadcrumbs,
+.projects-hero .breadcrumbs,
+.local-area-hero .breadcrumbs,
+.local-hub-hero .breadcrumbs {
+  color: white;
+}
+
+.directory-hero .breadcrumbs a,
+.service-hero .breadcrumbs a,
+.blog-index-hero .breadcrumbs a,
+.contact-page .breadcrumbs a,
+.pricing-hero .breadcrumbs a,
+.studio-hero .breadcrumbs a,
+.local-hero .breadcrumbs a,
+.projects-hero .breadcrumbs a,
+.local-area-hero .breadcrumbs a,
+.local-hub-hero .breadcrumbs a {
+  opacity: 1;
+}
+
+.directory-hero .breadcrumbs [aria-current="page"],
+.service-hero .breadcrumbs [aria-current="page"],
+.blog-index-hero .breadcrumbs [aria-current="page"],
+.contact-page .breadcrumbs [aria-current="page"],
+.pricing-hero .breadcrumbs [aria-current="page"],
+.studio-hero .breadcrumbs [aria-current="page"],
+.local-hero .breadcrumbs [aria-current="page"],
+.projects-hero .breadcrumbs [aria-current="page"],
+.local-area-hero .breadcrumbs [aria-current="page"],
+.local-hub-hero .breadcrumbs [aria-current="page"] {
+  opacity: .88;
+}
+
+.directory-hero .breadcrumbs > span:not([aria-current="page"]),
+.service-hero .breadcrumbs > span:not([aria-current="page"]),
+.blog-index-hero .breadcrumbs > span:not([aria-current="page"]),
+.contact-page .breadcrumbs > span:not([aria-current="page"]),
+.pricing-hero .breadcrumbs > span:not([aria-current="page"]),
+.studio-hero .breadcrumbs > span:not([aria-current="page"]),
+.local-hero .breadcrumbs > span:not([aria-current="page"]),
+.projects-hero .breadcrumbs > span:not([aria-current="page"]),
+.local-area-hero .breadcrumbs > span:not([aria-current="page"]),
+.local-hub-hero .breadcrumbs > span:not([aria-current="page"]) {
+  color: var(--orange);
+  opacity: 1;
+}
+
 .service-hero-art {
   background: var(--brand-cream);
   color: var(--ink);
@@ -4033,11 +4086,31 @@ h2 span {
 .blog-prompt,
 .projects-empty,
 .protocol-band,
-.contact-prompt,
 .local-checklist,
 .faq-intro-note {
   border: 1px solid var(--ink);
   background: var(--brand-cream-deep);
+}
+
+.contact-prompt {
+  border: 1px solid rgb(255 255 255 / 42%);
+  background: transparent;
+  color: white;
+  box-shadow: none;
+}
+
+.contact-prompt h2,
+.contact-prompt li,
+.contact-prompt .card-link-label {
+  color: white;
+}
+
+.contact-prompt li {
+  border-bottom-color: rgb(255 255 255 / 30%);
+}
+
+.contact-prompt li::before {
+  color: var(--orange);
 }
 
 .project-teaser-art,
