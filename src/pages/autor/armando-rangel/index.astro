@@ -3,7 +3,7 @@ import Header from '../../../components/Header.astro';
 import SiteFooter from '../../../components/SiteFooter.astro';
 import CharacterPortrait from '../../../components/CharacterPortrait.astro';
 import MainLayout from '../../../layouts/MainLayout.astro';
-import { BUSINESS_EMAIL, FOUNDER_JOB_TITLE, FOUNDER_NAME, FOUNDER_PROFILE_PATH, SITE_NAME, SOCIAL_LINKS } from '../../../site';
+import { BUSINESS_EMAIL, BUSINESS_PHONE, FOUNDER_JOB_TITLE, FOUNDER_NAME, FOUNDER_PROFILE_PATH, SITE_NAME, SOCIAL_LINKS, WHATSAPP_URL } from '../../../site';
 
 const description = 'Perfil profesional de Armando Rangel, fundador de Rangel Designs Studio. Conoce su enfoque de trabajo en diseño web, desarrollo y SEO.';
 const profileUrl = Astro.site ? new URL(FOUNDER_PROFILE_PATH, Astro.site).href : FOUNDER_PROFILE_PATH;
@@ -96,13 +96,13 @@ const schema = [
             <ul>{SOCIAL_LINKS.map((profile) => <li><a href={profile.href} rel="me">{profile.label}</a></li>)}</ul>
           </>}
           <h2>Contacto profesional</h2>
-          <p>Puedes escribir a <a href={`mailto:${BUSINESS_EMAIL}`}>{BUSINESS_EMAIL}</a> o preparar una consulta desde la <a href="/contacto/">página de contacto</a>. En el mensaje conviene indicar qué hace el negocio, qué necesita resolver y si ya existe una web.</p>
+          <p>Puedes escribir por <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" data-whatsapp>WhatsApp</a> al <a href={`tel:${BUSINESS_PHONE.replaceAll(' ', '')}`}>{BUSINESS_PHONE}</a>, enviar un correo a <a href={`mailto:${BUSINESS_EMAIL}`}>{BUSINESS_EMAIL}</a> o preparar una consulta desde la <a href="/contacto/">página de contacto</a>. En el mensaje conviene indicar qué hace el negocio, qué necesita resolver y si ya existe una web.</p>
         </div>
       </article>
 
       <section class="contact-band section-pad">
         <h2>Conversemos sobre<br />el proyecto real.</h2>
-        <a class="button button-paper" href="/contacto/">Cuéntame tu proyecto <span aria-hidden="true">↗</span></a>
+        <div class="contact-band-actions"><a class="button button-paper" href="/contacto/">Solicitar cotización <span aria-hidden="true">↗</span></a><a class="button button-whatsapp" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" data-whatsapp>WhatsApp <span aria-hidden="true">↗</span></a></div>
         <span class="contact-spark" aria-hidden="true">✳</span>
       </section>
     </main>

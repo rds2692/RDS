@@ -31,7 +31,7 @@ const priceSuffix = plan.payment.startsWith('Mensual') ? '/ mes' : '';
   {plan.scope && <p class="price-card-scope">{plan.scope}</p>}
   <p class="price-card-amount"><strong>{price}</strong><span>CLP {priceSuffix}</span></p>
   {(plan.audience || plan.description) && <p class="price-card-audience">{plan.audience || plan.description}</p>}
-  <a class="button button-ink price-card-cta" href={`/contacto/?servicio=${encodeURIComponent(plan.name)}`}>Consultar este servicio <span aria-hidden="true">↗</span></a>
+  <a class="button button-ink price-card-cta" href={`/contacto/?servicio=${encodeURIComponent(plan.name)}`}>Solicitar cotización <span aria-hidden="true">↗</span></a>
   <h4>Incluye</h4>
   <ul>{plan.includes.map((item) => <li><span aria-hidden="true">✳</span>{item}</li>)}</ul>
   {plan.excludes && <details class="price-exclusions"><summary>Qué no incluye</summary><ul>{plan.excludes.map((item) => <li>{item}</li>)}</ul></details>}

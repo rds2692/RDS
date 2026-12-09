@@ -2,10 +2,14 @@ export const SITE_NAME = 'Rangel Designs Studio';
 export const FOUNDER_NAME = 'Armando Rangel';
 export const FOUNDER_JOB_TITLE = 'Fundador y responsable de proyectos';
 export const FOUNDER_PROFILE_PATH = '/autor/armando-rangel/';
-export const SITE_LAST_REVIEWED = '2026-11-28';
+export const SITE_LAST_REVIEWED = '2026-12-09';
 export const BUSINESS_EMAIL = import.meta.env.PUBLIC_BUSINESS_EMAIL || 'hola@rangel.design';
-export const BUSINESS_PHONE = import.meta.env.PUBLIC_BUSINESS_PHONE || '';
-export const WHATSAPP_URL = import.meta.env.PUBLIC_WHATSAPP_URL || '';
+export const BUSINESS_PHONE = import.meta.env.PUBLIC_BUSINESS_PHONE || '+56 9 8300 6611';
+export const WHATSAPP_NUMBER = import.meta.env.PUBLIC_WHATSAPP_NUMBER || '56983006611';
+export const WHATSAPP_BASE_URL = (import.meta.env.PUBLIC_WHATSAPP_URL || `https://wa.me/${WHATSAPP_NUMBER}`)
+  .split('?')[0];
+export const buildWhatsAppUrl = (message: string) => `${WHATSAPP_BASE_URL}?text=${encodeURIComponent(message)}`;
+export const WHATSAPP_URL = buildWhatsAppUrl('Hola, quiero cotizar un proyecto de diseño web o SEO con RDS.');
 export const SOCIAL_LINKS: { label: string; href: string }[] = (import.meta.env.PUBLIC_SOCIAL_PROFILES || '')
   .split(',')
   .map((href: string) => href.trim())

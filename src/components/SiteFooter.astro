@@ -14,7 +14,7 @@ const year = new Date().getFullYear();
     <div class="footer-links">
       <div><h2>Explora</h2>{NAV_ITEMS.map((item) => <a href={item.href}>{item.label}</a>)}<a href="/contacto/">Contacto</a><a href={FOUNDER_PROFILE_PATH}>Sobre Armando</a></div>
       <div><h2>Servicios</h2>{SERVICES.map((service) => <a href={service.slug}>{service.shortTitle}</a>)}<a href="/diseno-web-empresas/">Web para empresas</a><a href="/rediseno-web/">Rediseño web</a><a href="/diseno-web-santiago/">Diseño web en Santiago</a><a href="/seo-local-santiago/">SEO local Santiago</a></div>
-      <div class="footer-contact"><h2>¿Tienes una idea?</h2><a class="footer-email" href={`mailto:${BUSINESS_EMAIL}`}>{BUSINESS_EMAIL} ↗</a>{BUSINESS_PHONE && <a href={`tel:${BUSINESS_PHONE.replaceAll(' ', '')}`}>{BUSINESS_PHONE}</a>}{WHATSAPP_URL && <a href={WHATSAPP_URL}>WhatsApp ↗</a>}<a href="/contacto/">Cuéntame tu proyecto</a></div>
+      <div class="footer-contact"><h2>¿Quieres una cotización?</h2>{WHATSAPP_URL && <a class="footer-whatsapp" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" data-whatsapp>WhatsApp {BUSINESS_PHONE} ↗</a>}{BUSINESS_PHONE && <a href={`tel:${BUSINESS_PHONE.replaceAll(' ', '')}`}>Llamar {BUSINESS_PHONE}</a>}<a class="footer-email" href={`mailto:${BUSINESS_EMAIL}`}>{BUSINESS_EMAIL} ↗</a><a href="/contacto/">Preparar mi consulta</a></div>
     </div>
   </div>
   <div class="footer-bottom"><span>© {year} RANGEL DESIGNS STUDIO</span><a href="/privacidad/">Privacidad</a><a href="/condiciones/">Condiciones</a><a href="#top">Volver arriba ↑</a><span>DISEÑO · SEO · IA</span></div>

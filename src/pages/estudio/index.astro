@@ -3,7 +3,7 @@ import Header from '../../components/Header.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
 import CharacterPortrait from '../../components/CharacterPortrait.astro';
 import MainLayout from '../../layouts/MainLayout.astro';
-import { BUSINESS_EMAIL, FOUNDER_NAME, SITE_NAME } from '../../site';
+import { BUSINESS_EMAIL, FOUNDER_NAME, SITE_NAME, WHATSAPP_URL } from '../../site';
 const description = 'Conoce Rangel Designs Studio: un estudio digital que reúne diseño web, SEO y estrategia para crear una presencia online más clara.';
 ---
 <MainLayout title="El estudio | Rangel Designs Studio" description={description} schema={{ '@type': 'AboutPage', name: 'El estudio Rangel Designs Studio', description, inLanguage: 'es-CL', about: { '@type': 'Organization', name: SITE_NAME, email: BUSINESS_EMAIL } }}>
@@ -26,6 +26,6 @@ const description = 'Conoce Rangel Designs Studio: un estudio digital que reúne
         <p>La trayectoria, el rol y los criterios editoriales de <a href="/autor/armando-rangel/">{FOUNDER_NAME}</a> están explicados en su perfil. Si necesitas comprobar una experiencia concreta antes de contratar, puedes solicitarla durante la conversación inicial.</p>
       </div>
     </article>
-    <section class="contact-band section-pad"><h2>¿Lo pensamos<br />juntos?</h2><a class="button button-paper" href={`mailto:${BUSINESS_EMAIL}?subject=${encodeURIComponent('Proyecto digital con RDS')}`}>Escríbenos <span aria-hidden="true">↗</span></a><span class="contact-spark" aria-hidden="true">✳</span></section>
+    <section class="contact-band section-pad"><h2>¿Lo pensamos<br />juntos?</h2><div class="contact-band-actions"><a class="button button-paper" href="/contacto/">Solicitar cotización <span aria-hidden="true">↗</span></a><a class="button button-whatsapp" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" data-whatsapp>WhatsApp <span aria-hidden="true">↗</span></a></div><span class="contact-spark" aria-hidden="true">✳</span></section>
   </main><SiteFooter /></div>
 </MainLayout>

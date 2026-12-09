@@ -4,7 +4,7 @@ import SiteFooter from '../../components/SiteFooter.astro';
 import MainLayout from '../../layouts/MainLayout.astro';
 import { BUSINESS_EMAIL } from '../../site';
 
-const description = 'Información sobre el tratamiento de datos en Rangel Designs Studio. El formulario prepara un correo y no guarda los datos en el sitio.';
+const description = 'Información sobre el tratamiento de datos en Rangel Designs Studio. El formulario prepara una consulta para WhatsApp y no guarda los datos en el sitio.';
 const schema = { '@type': 'WebPage', name: 'Privacidad y tratamiento de datos', description, inLanguage: 'es-CL' };
 ---
 <MainLayout title="Privacidad y tratamiento de datos | RDS" description={description} schema={schema}>
@@ -17,17 +17,17 @@ const schema = { '@type': 'WebPage', name: 'Privacidad y tratamiento de datos', 
       </header>
       <div class="article-content">
         <h2>Qué datos recibe el sitio</h2>
-        <p>El formulario de contacto no envía datos a una base de datos de RDS. Cuando pulsas “Preparar correo”, el navegador ordena los campos que escribiste y abre tu aplicación de correo con un mensaje listo para revisar. El sitio no guarda esos campos.</p>
-        <p>La información solo llega a RDS si decides enviar el correo desde tu proveedor. En ese caso puede incluir nombre, empresa, correo, teléfono, necesidad y mensaje. Se utiliza para responder la consulta y preparar una eventual propuesta.</p>
+        <p>El formulario de contacto no envía datos a una base de datos del sitio. Cuando pulsas “Continuar por WhatsApp”, el navegador ordena los campos que escribiste y abre WhatsApp con un mensaje listo para revisar. El sitio no guarda esos campos.</p>
+        <p>La información solo llega a RDS si decides enviar el mensaje desde WhatsApp. Puede incluir nombre, empresa, correo, teléfono, sitio web actual, necesidad y mensaje. Se utiliza para responder la consulta y preparar una eventual propuesta.</p>
         <h2>Quién procesa el mensaje</h2>
-        <p>El correo se transmite y almacena mediante los servicios que usan tu proveedor y el buzón de RDS. RDS no controla las políticas de esos proveedores. También se pueden generar registros técnicos en el hosting, como dirección IP, fecha, navegador y recurso solicitado, para seguridad y funcionamiento.</p>
+        <p>WhatsApp procesa y almacena el mensaje según sus propias condiciones. RDS recibe la consulta en el número comercial publicado y no controla las políticas de WhatsApp. También se pueden generar registros técnicos en el hosting, como dirección IP, fecha, navegador y recurso solicitado, para seguridad y funcionamiento.</p>
         <h2>Cuánto tiempo se conserva</h2>
         <p>Los mensajes se conservan durante el tiempo necesario para responder, mantener el historial de una relación comercial o cumplir obligaciones aplicables. Si una consulta no avanza, puedes solicitar su eliminación cuando no exista una obligación que impida hacerlo.</p>
         <h2>Tus solicitudes</h2>
         <p>Puedes pedir información sobre los datos asociados a tu consulta, solicitar una corrección o pedir su eliminación escribiendo a <a href={`mailto:${BUSINESS_EMAIL}`}>{BUSINESS_EMAIL}</a>. Incluye el correo desde el que enviaste el mensaje para poder identificar la conversación.</p>
         <h2>Analítica y servicios externos</h2>
         <p>La analítica está desactivada mientras no se configure un identificador público de Google Analytics 4 en el entorno de compilación. Si se activa, Google recibe datos de uso y navegación técnica para elaborar informes agregados. La instalación debe revisar cookies, retención y consentimiento antes de publicarse.</p>
-        <p>El formulario envía un evento técnico llamado <code>contact_mailto_opened</code> cuando prepara el correo. Ese evento no confirma que el mensaje haya sido enviado ni incluye el contenido del formulario.</p>
+        <p>El formulario envía un evento técnico llamado <code>whatsapp_quote_opened</code> cuando prepara la consulta. Los clics directos pueden registrarse como <code>whatsapp_click</code>. Esos eventos no confirman que el mensaje haya sido enviado ni incluyen el contenido del formulario.</p>
         <h2>Cambios en esta política</h2>
         <p>La política se revisará cuando cambie el formulario, el hosting, la analítica o la forma de gestionar consultas. Para asuntos comerciales, consulta también las <a href="/condiciones/">condiciones de contratación</a>.</p>
       </div>

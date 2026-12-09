@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import {
   BUSINESS_EMAIL,
+  BUSINESS_PHONE,
   FOUNDER_JOB_TITLE,
   FOUNDER_NAME,
   FOUNDER_PROFILE_PATH,
@@ -127,6 +128,13 @@ const organizationSchema = includeOrganization ? [{
   '@id': organizationId,
   name: SITE_NAME,
   email: BUSINESS_EMAIL,
+  telephone: BUSINESS_PHONE.replaceAll(' ', ''),
+  contactPoint: {
+    '@type': 'ContactPoint',
+    telephone: BUSINESS_PHONE.replaceAll(' ', ''),
+    contactType: 'sales',
+    availableLanguage: ['es'],
+  },
   url: siteUrl,
   logo: siteUrl ? `${siteUrl}/favicon.svg` : '/favicon.svg',
   founder: { '@id': personId },
@@ -209,6 +217,33 @@ const absoluteImage = siteUrl ? new URL(socialImage, `${siteUrl}/`).href : undef
   </head>
   <body>
     <slot />
-    <script>import '../scripts/animations';</script>
+    <script>
+      import '../scripts/animations';
+
+      const analyticsWindow = window as Window & { dataLayer?: Record<string, unknown>[] };
+      analyticsWindow.dataLayer ??= [];
+
+      document.addEventListener('click', (event) => {
+        const target = event.target;
+        if (!(target instanceof Element)) return;
+        const link = target.closest<HTMLAnchorElement>('a[href]');
+        if (!link) return;
+
+        const conversion = link.hasAttribute('data-whatsapp')
+          ? 'whatsapp_click'
+          : link.href.startsWith('tel:')
+            ? 'phone_click'
+            : link.href.startsWith('mailto:')
+              ? 'email_click'
+              : undefined;
+
+        if (!conversion) return;
+        analyticsWindow.dataLayer?.push({
+          event: conversion,
+          link_url: link.href,
+          page_path: window.location.pathname,
+        });
+      });
+    </script>
   </body>
 </html>

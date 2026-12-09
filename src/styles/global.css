@@ -82,6 +82,8 @@ h3 { font-size: clamp(1.45rem, 2vw, 2rem); line-height: 1.05; }
 .button-primary:hover { background: #6358cf; }
 .button-ink { color: var(--paper); background: var(--ink); }
 .button-paper { color: var(--ink); background: var(--paper); }
+.button-whatsapp { color: #0b2e16; background: #25d366; }
+.button-whatsapp:hover { background: #36df74; }
 .button span, .text-link span { font-size: 1.2rem; }
 .text-link { display: inline-flex; align-items: center; gap: .65rem; width: fit-content; border-bottom: 1px solid currentColor; padding-bottom: .25rem; font-size: .92rem; font-weight: 700; }
 .text-link:hover { color: var(--violet); }
@@ -211,6 +213,7 @@ h3 { font-size: clamp(1.45rem, 2vw, 2rem); line-height: 1.05; }
 .contact-band { position: relative; display: flex; flex-direction: column; align-items: flex-start; padding-block: clamp(4rem, 8vw, 8rem); overflow: hidden; background: var(--violet); color: var(--paper); }
 .contact-band h2 { max-width: 1000px; margin-bottom: 2rem; font-size: clamp(3.2rem, 8vw, 8rem); }
 .contact-band .eyebrow { color: var(--mint); }
+.contact-band-actions { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 1rem; }
 .contact-spark { position: absolute; right: 8%; top: 20%; color: var(--orange); font-size: clamp(4rem, 10vw, 10rem); transform: rotate(17deg); }
 
 /* Service detail pages */
@@ -326,6 +329,7 @@ h3 { font-size: clamp(1.45rem, 2vw, 2rem); line-height: 1.05; }
 .article-content blockquote { margin: 2rem 0; padding: .4rem 0 .4rem 1.2rem; border-left: 4px solid var(--orange); }
 .article-end { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; max-width: 790px; margin: 0 auto; padding: 2rem 1.5rem 4rem; border-top: 1px solid rgb(23 23 23 / 28%); }
 .article-end p { margin: 0; font: 900 1.35rem var(--font-family); letter-spacing: -.04em; }
+.article-end-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
 
 /* About, contact and fallback */
 .studio-hero { background: var(--mint); }
@@ -2471,6 +2475,23 @@ h2 span {
   align-items: center;
 }
 
+.contact-page .contact-direct-channels {
+  justify-content: center;
+}
+
+.contact-page .contact-direct-channels a {
+  color: white;
+}
+
+.contact-page .contact-direct-channels .button {
+  margin-top: 0;
+  color: var(--ink);
+}
+
+.contact-page .contact-direct-channels .email-direct {
+  margin-top: 0;
+}
+
 .contact-prompt {
   width: min(100%, 760px);
   margin-inline: auto;
@@ -4315,6 +4336,12 @@ h2 span {
   .projects-hero::before,
   .local-area-hero::before,
   .local-hub-hero::before {
+    display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .contact-prompt .prompt-doodle {
     display: none;
   }
 }

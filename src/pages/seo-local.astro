@@ -3,7 +3,7 @@ import Header from '../components/Header.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import MainLayout from '../layouts/MainLayout.astro';
 import PriceCard from '../components/PriceCard.astro';
-import { BUSINESS_EMAIL, SITE_NAME } from '../site';
+import { BUSINESS_EMAIL, BUSINESS_PHONE, SITE_NAME } from '../site';
 import { LOCAL_PAGE_PACKS, MONTHLY_PLANS, formatCLP } from '../data/pricing';
 const localPlans = LOCAL_PAGE_PACKS.map((pack) => ({
   name: `${pack.quantity} ${pack.quantity === 1 ? 'página local' : 'páginas locales'}`,
@@ -15,7 +15,7 @@ const localPlans = LOCAL_PAGE_PACKS.map((pack) => ({
 }));
 const description = 'SEO local para las zonas donde tu empresa presta servicios. Conoce los planes de posicionamiento local y los paquetes de páginas por comuna.';
 ---
-<MainLayout title="SEO local y páginas por zona | RDS" description={description} schema={{ '@type': 'Service', name: 'SEO local y páginas por zona', description, serviceType: 'SEO local', provider: { '@type': 'Organization', name: SITE_NAME, email: BUSINESS_EMAIL }, inLanguage: 'es-CL' }}>
+<MainLayout title="SEO local y páginas por zona | RDS" description={description} schema={{ '@type': 'Service', name: 'SEO local y páginas por zona', description, serviceType: 'SEO local', provider: { '@type': 'Organization', name: SITE_NAME, email: BUSINESS_EMAIL, telephone: BUSINESS_PHONE.replaceAll(' ', '') }, inLanguage: 'es-CL' }}>
   <div id="top" class="site-shell"><Header /><main id="contenido">
     <section class="directory-hero local-hero section-pad"><nav class="breadcrumbs" aria-label="Migas de pan"><a href="/">Inicio</a><span>/</span><a href="/servicios/">Servicios</a><span>/</span><span aria-current="page">SEO local</span></nav><h1>Que te encuentren en las zonas donde <span>sí trabajas.</span></h1><p class="directory-intro">El SEO local combina información del negocio, páginas útiles para cada zona y una estrategia de visibilidad en buscadores. Cada página local debe describir servicios que la empresa realmente ofrece allí.</p></section>
     <section class="local-explainer section-pad"><div><h2>Una página local no es una web nueva.</h2><p>Las páginas de comuna o zona se incorporan dentro del sitio del cliente. Se cotizan por cantidad y complejidad; no se regalan dentro de la mensualidad. La mensualidad cubre el trabajo recurrente descrito en cada plan.</p><a class="button button-ink" href="/auditoria-seo/">¿Tu sitio lo construyó otro equipo? Empieza con una auditoría <span aria-hidden="true">↗</span></a></div><aside class="local-checklist"><h3>Una página de zona útil incluye:</h3><ul><li>Confirmación de cobertura real</li><li>Servicio disponible en esa zona</li><li>Contenido que no sea una copia cambiando solo el nombre</li><li>Contacto y siguiente paso</li><li>Enlace interno y metadatos propios</li></ul></aside></section>

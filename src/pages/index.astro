@@ -8,7 +8,7 @@ import PriceCard from '../components/PriceCard.astro';
 import FaqAccordion from '../components/FaqAccordion.astro';
 import CharacterPortrait from '../components/CharacterPortrait.astro';
 import MainLayout from '../layouts/MainLayout.astro';
-import { SERVICES, SITE_DESCRIPTION, SITE_NAME } from '../site';
+import { SERVICES, SITE_DESCRIPTION, SITE_NAME, WHATSAPP_URL } from '../site';
 import { AUDIT, MONTHLY_PLANS, WEB_PLANS, formatCLP } from '../data/pricing';
 import { FEATURED_FAQS } from '../data/faqs';
 
@@ -32,12 +32,13 @@ const schema = [
       <section class="hero-split-section section-pad" aria-labelledby="hero-title">
         <div class="hero-split-layout">
           <div class="hero-split-copy">
-            <h1 id="hero-title">HACEMOS MARCAS<br />QUE SE VEN.<br /><span>Y SE ENCUENTRAN.</span></h1>
+            <h1 id="hero-title">DISEÑO WEB Y SEO<br />PARA CAPTAR CLIENTES.<br /><span>Y RECIBIR CONSULTAS.</span></h1>
             <p class="hero-split-subline">DISEÑO WEB <i>✳</i> POSICIONAMIENTO SEO <i>✳</i> CONTENIDO PARA IA</p>
-            <p class="hero-split-description">Diseñamos y desarrollamos sitios con estrategia, personalidad y una estructura preparada para que tu negocio sea comprendido, recordado y encontrado.</p>
+            <p class="hero-split-description">Creamos sitios claros y rápidos y trabajamos el posicionamiento para que tu negocio sea comprendido, recordado y encontrado por clientes que necesitan lo que ofreces.</p>
             <div class="hero-split-actions">
-              <a class="button button-red" href="/contacto/">CUÉNTAME TU PROYECTO <span aria-hidden="true">↗</span></a>
-              <a class="text-link" href="#servicios">VER LO QUE HACEMOS <span aria-hidden="true">↓</span></a>
+              <a class="button button-red" href="/contacto/">SOLICITAR COTIZACIÓN <span aria-hidden="true">↗</span></a>
+              <a class="button button-whatsapp" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" data-whatsapp>COTIZAR POR WHATSAPP <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="#servicios">VER SERVICIOS <span aria-hidden="true">↓</span></a>
             </div>
           </div>
           <div class="hero-character-stage">
