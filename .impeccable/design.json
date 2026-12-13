@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T10:04:48-03:00",
+  "title": "Design System: Rangel Designs Studio",
+  "extensions": {
+    "colorMeta": {
+      "signal-blue": {
+        "role": "primary",
+        "displayName": "Señal azul",
+        "canonical": "#0248e6",
+        "tonalRamp": ["#121e3b", "#0f307b", "#023ec5", "#0753fd", "#447dfd", "#81a7fe", "#c4d4f8", "#ebf0f9"]
+      },
+      "signal-blue-deep": {
+        "role": "secondary",
+        "displayName": "Azul de profundidad",
+        "canonical": "#082d9f",
+        "tonalRamp": ["#131d39", "#132b77", "#0a36bd", "#1148f3", "#4b75f6", "#86a2f9", "#c6d2f6", "#eceff9"]
+      },
+      "signal-orange": {
+        "role": "secondary",
+        "displayName": "Naranja de señal",
+        "canonical": "#f65e12",
+        "tonalRamp": ["#3a2013", "#783412", "#c04507", "#f65b0e", "#f88449", "#faac84", "#f6d6c5", "#f9f0ec"]
+      },
+      "signal-ink": {
+        "role": "neutral",
+        "displayName": "Tinta editorial",
+        "canonical": "#111217",
+        "tonalRamp": ["#232429", "#3d3f4d", "#555a72", "#6f7695", "#9297af", "#b6b9c9", "#dadbe2", "#f1f2f3"]
+      },
+      "signal-cream": {
+        "role": "neutral",
+        "displayName": "Papel cálido",
+        "canonical": "#f6ede1",
+        "tonalRamp": ["#32281b", "#634927", "#996b2e", "#c58c3f", "#d3a86e", "#e2c49d", "#ece0d0", "#f6f3ee"]
+      },
+      "signal-cream-deep": {
+        "role": "neutral",
+        "displayName": "Papel profundo",
+        "canonical": "#e8dccd",
+        "tonalRamp": ["#2e271e", "#594730", "#88683f", "#b08754", "#c4a57e", "#d7c2a8", "#e8dfd4", "#f5f3f0"]
+      },
+      "signal-blue-soft": {
+        "role": "tertiary",
+        "displayName": "Azul de archivo",
+        "canonical": "#dbe5ff",
+        "tonalRamp": ["#111d3b", "#0e2c7c", "#0037c7", "#054bff", "#4277ff", "#80a3ff", "#c3d2f8", "#ebeff9"]
+      },
+      "signal-sand": {
+        "role": "tertiary",
+        "displayName": "Arena de ruta",
+        "canonical": "#efe3d5",
+        "tonalRamp": ["#30271d", "#5e472c", "#906737", "#ba864a", "#cba476", "#dcc1a3", "#eadfd2", "#f5f2ef"]
+      },
+      "signal-surface": {
+        "role": "neutral",
+        "displayName": "Superficie de lectura",
+        "canonical": "#fffaf4",
+        "tonalRamp": ["#3b2811", "#7c4a0e", "#c76c00", "#ff8d05", "#ffa942", "#ffc580", "#f8e0c3", "#f9f3eb"]
+      },
+      "whatsapp-green": {
+        "role": "functional",
+        "displayName": "Verde de contacto",
+        "canonical": "#25d366",
+        "tonalRamp": ["#173523", "#1e6b3b", "#1ea952", "#2ada6c", "#5ee390", "#93ecb4", "#cbf0d9", "#edf7f1"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Cartel principal",
+        "purpose": "Homepage hero statements and the largest campaign lines."
+      },
+      "headline": {
+        "displayName": "Titular de sección",
+        "purpose": "Section titles which function as editorial posters."
+      },
+      "title": {
+        "displayName": "Título de componente",
+        "purpose": "Card names, prices, and compact subheads."
+      },
+      "body": {
+        "displayName": "Texto editorial",
+        "purpose": "Long-form reading, service explanations, and prose."
+      },
+      "label": {
+        "displayName": "Señal de interfaz",
+        "purpose": "Navigation metadata, eyebrows, breadcrumbs, card indexes, and control text."
+      }
+    },
+    "shadows": [
+      {
+        "name": "floating-contact",
+        "value": "4px 4px 0 #111217",
+        "purpose": "Fixed WhatsApp contact control only."
+      },
+      {
+        "name": "portrait-cast",
+        "value": "14px 18px 0 rgb(17 18 23 / 13%)",
+        "purpose": "Homepage character imagery where a directional break from the flat field is useful."
+      },
+      {
+        "name": "featured-panel",
+        "value": "12px 12px 0 rgb(5 31 28 / 38%)",
+        "purpose": "Rare local or presentation panels that must read as pinned objects."
+      }
+    ],
+    "motion": [
+      {
+        "name": "quick-lift",
+        "value": "transform 0.18s ease",
+        "purpose": "Buttons, navigation controls, and the floating contact action."
+      },
+      {
+        "name": "surface-lift",
+        "value": "transform 0.25s ease, filter 0.25s ease",
+        "purpose": "Editorial links, route cards, and presentation panels."
+      },
+      {
+        "name": "heading-entry",
+        "value": "translateY(38px) to 0 over 0.78s with power3.out",
+        "purpose": "Reveal a heading when it first enters the viewport."
+      },
+      {
+        "name": "group-entry",
+        "value": "translateY(54px), scale 0.985, stagger 0.075s over 0.8s with power3.out",
+        "purpose": "Reveal a group of cards or controls as one authored sequence."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile-compact",
+        "value": "520px"
+      },
+      {
+        "name": "mobile-navigation",
+        "value": "760px"
+      },
+      {
+        "name": "layout-compact",
+        "value": "1000px"
+      },
+      {
+        "name": "shell-max",
+        "value": "1600px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Navigation CTA",
+      "kind": "nav",
+      "refersTo": "nav-cta",
+      "description": "Orange square action inside the cobalt sticky navigation.",
+      "html": "<a class=\"ds-nav-cta\" href=\"/contacto/\">Cotizar <span aria-hidden=\"true\">↗</span></a>",
+      "css": ".ds-nav-cta { display: inline-flex; min-height: 50px; align-items: center; justify-content: space-between; gap: 1rem; padding: .65rem 1rem; background: #f65e12; color: #fff; font: 900 .72rem/1 Arial, sans-serif; letter-spacing: .055em; text-decoration: none; text-transform: uppercase; transition: background .18s ease, transform .18s ease; } .ds-nav-cta:hover { background: #bd4f3f; transform: translateY(-2px); } .ds-nav-cta:focus-visible { outline: 3px solid #f6ede1; outline-offset: 4px; } .ds-nav-cta:active { background: #a84436; transform: translateY(0); }"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main orange-red action for requesting a quote.",
+      "html": "<a class=\"ds-button-primary\" href=\"/contacto/\">Solicitar cotización <span aria-hidden=\"true\">↗</span></a>",
+      "css": ".ds-button-primary { display: inline-flex; min-height: 50px; align-items: center; justify-content: space-between; gap: 1.4rem; padding: .85rem 1.15rem; border: 0; border-radius: 0; background: #f65e12; color: #fff; font: 900 .78rem/1.2 Arial, sans-serif; letter-spacing: .055em; text-decoration: none; text-transform: uppercase; transition: background .18s ease, transform .18s ease; } .ds-button-primary:hover { background: #bd4f3f; transform: translateY(-3px); } .ds-button-primary:focus-visible { outline: 3px solid #f6ede1; outline-offset: 4px; } .ds-button-primary:active { background: #a84436; transform: translateY(-1px); }"
+    },
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Dark square action for secondary but decisive navigation.",
+      "html": "<a class=\"ds-button-ink\" href=\"/servicios/\">Explorar servicios <span aria-hidden=\"true\">↗</span></a>",
+      "css": ".ds-button-ink { display: inline-flex; min-height: 50px; align-items: center; justify-content: space-between; gap: 1.4rem; padding: .85rem 1.15rem; border: 0; border-radius: 0; background: #111217; color: #fff; font: 900 .78rem/1.2 Arial, sans-serif; letter-spacing: .055em; text-decoration: none; text-transform: uppercase; transition: background .18s ease, transform .18s ease; } .ds-button-ink:hover { background: #0248e6; transform: translateY(-3px); } .ds-button-ink:focus-visible { outline: 3px solid #f6ede1; outline-offset: 4px; } .ds-button-ink:active { background: #082d9f; transform: translateY(-1px); }"
+    },
+    {
+      "name": "Blue Service Card",
+      "kind": "card",
+      "refersTo": "service-card-blue",
+      "description": "Cobalt poster panel for web development or GEO/AEO services.",
+      "html": "<a class=\"ds-service-card ds-service-blue\" href=\"/diseno-web/\"><span class=\"ds-card-index\">01 / WEB</span><span class=\"ds-card-art\">WEB</span><strong>Diseño y desarrollo web</strong><span>Una web clara, responsive y preparada con SEO inicial.</span><span class=\"ds-card-link\">Conoce el servicio →</span></a>",
+      "css": ".ds-service-card { display: flex; min-height: 300px; box-sizing: border-box; flex-direction: column; gap: .9rem; padding: 1rem; color: #111217; text-decoration: none; transition: transform .25s ease, filter .25s ease; } .ds-service-card:hover { transform: translateY(-5px); filter: saturate(1.05); } .ds-service-card:focus-visible { outline: 3px solid #f6ede1; outline-offset: 4px; } .ds-service-card:active { transform: translateY(-2px); } .ds-service-blue { background: #0248e6; color: #fff; } .ds-card-index, .ds-card-link { font: 900 .58rem/1.3 Arial, sans-serif; letter-spacing: .075em; text-transform: uppercase; } .ds-card-art { display: grid; min-height: 120px; place-items: center; background: rgb(255 255 255 / 16%); font: 900 3rem/.9 Arial, sans-serif; letter-spacing: -.06em; } .ds-service-card strong { margin-top: auto; font: 900 2.2rem/.92 Arial, sans-serif; letter-spacing: -.055em; text-transform: uppercase; } .ds-service-card > span:not(.ds-card-index, .ds-card-art, .ds-card-link) { font: 400 .94rem/1.5 Arial, sans-serif; opacity: .82; } .ds-card-link { display: inline-flex; width: fit-content; padding-bottom: .35rem; border-bottom: 1px solid currentColor; }"
+    },
+    {
+      "name": "Orange Service Card",
+      "kind": "card",
+      "refersTo": "service-card-orange",
+      "description": "Orange poster panel for search, local SEO, or service routing.",
+      "html": "<a class=\"ds-service-card ds-service-orange\" href=\"/seo/\"><span class=\"ds-card-index\">02 / SEARCH</span><span class=\"ds-card-art\">SEARCH</span><strong>Posicionamiento SEO mensual</strong><span>Trabajo continuo en SEO técnico, contenidos y visibilidad local.</span><span class=\"ds-card-link\">Conoce el servicio →</span></a>",
+      "css": ".ds-service-card { display: flex; min-height: 300px; box-sizing: border-box; flex-direction: column; gap: .9rem; padding: 1rem; text-decoration: none; transition: transform .25s ease, filter .25s ease; } .ds-service-card:hover { transform: translateY(-5px); filter: saturate(1.05); } .ds-service-card:focus-visible { outline: 3px solid #f6ede1; outline-offset: 4px; } .ds-service-card:active { transform: translateY(-2px); } .ds-service-orange { background: #f65e12; color: #111217; } .ds-card-index, .ds-card-link { font: 900 .58rem/1.3 Arial, sans-serif; letter-spacing: .075em; text-transform: uppercase; } .ds-card-art { display: grid; min-height: 120px; place-items: center; background: rgb(255 255 255 / 22%); font: 900 3rem/.9 Arial, sans-serif; letter-spacing: -.06em; } .ds-service-card strong { margin-top: auto; font: 900 2.2rem/.92 Arial, sans-serif; letter-spacing: -.055em; text-transform: uppercase; } .ds-service-card > span:not(.ds-card-index, .ds-card-art, .ds-card-link) { font: 400 .94rem/1.5 Arial, sans-serif; opacity: .82; } .ds-card-link { display: inline-flex; width: fit-content; padding-bottom: .35rem; border-bottom: 1px solid currentColor; }"
+    },
+    {
+      "name": "Price Card",
+      "kind": "card",
+      "refersTo": "price-card",
+      "description": "Square plan card with a strong top accent and tabular price.",
+      "html": "<article class=\"ds-price-card\"><p class=\"ds-price-kicker\">PAGO ÚNICO</p><h3>Web Business</h3><p class=\"ds-price-scope\">Sitio corporativo · hasta 6 páginas</p><p class=\"ds-price-value\">$490.000 <span>CLP</span></p><a class=\"ds-price-cta\" href=\"/contacto/\">Solicitar cotización ↗</a></article>",
+      "css": ".ds-price-card { box-sizing: border-box; min-height: 360px; padding: 1.4rem; border: 1px solid #d8d5d0; border-top: 6px solid #0248e6; background: #fffaf4; color: #111217; } .ds-price-kicker, .ds-price-value span { margin: 0 0 .75rem; color: #565866; font: 700 .63rem/1.3 Arial, sans-serif; letter-spacing: .07em; text-transform: uppercase; } .ds-price-card h3 { margin: 0 0 .5rem; font: 900 2rem/.95 Arial, sans-serif; letter-spacing: -.055em; text-transform: uppercase; } .ds-price-scope { min-height: 2.6rem; color: #41423f; font: 600 .88rem/1.4 Arial, sans-serif; } .ds-price-value { display: block; margin: 1rem 0; font: 900 2.5rem/.95 Arial, sans-serif; letter-spacing: -.055em; font-variant-numeric: tabular-nums; } .ds-price-value span { display: block; margin-top: .2rem; } .ds-price-cta { display: flex; min-height: 50px; box-sizing: border-box; align-items: center; justify-content: space-between; margin-top: 1rem; padding: .85rem 1.15rem; background: #111217; color: #fff; font: 900 .78rem/1.2 Arial, sans-serif; letter-spacing: .055em; text-decoration: none; text-transform: uppercase; transition: background .18s ease, transform .18s ease; } .ds-price-cta:hover { background: #0248e6; transform: translateY(-2px); } .ds-price-cta:focus-visible { outline: 3px solid #f65e12; outline-offset: 4px; } .ds-price-cta:active { background: #082d9f; transform: translateY(0); }"
+    },
+    {
+      "name": "Form Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Square labeled input with a bright reading surface.",
+      "html": "<label class=\"ds-field\"><span>Nombre *</span><input class=\"ds-input\" type=\"text\" placeholder=\"Tu nombre\" /></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: .45rem; color: #111217; font: 700 .83rem/1.3 Arial, sans-serif; } .ds-input { width: 100%; min-height: 48px; box-sizing: border-box; padding: .7rem .8rem; border: 1px solid #111217; border-radius: 0; background: #fffaf4; color: #111217; font: 400 1rem/1.3 Arial, sans-serif; transition: background .18s ease; } .ds-input:hover { background: #fff; } .ds-input:focus-visible { outline: 3px solid #f65e12; outline-offset: 2px; background: #fff; } .ds-input:active { background: #f6ede1; } .ds-input:disabled { cursor: not-allowed; opacity: .55; }"
+    },
+    {
+      "name": "FAQ Disclosure",
+      "kind": "custom",
+      "description": "Native disclosure row separated by thin rules and a rotating plus.",
+      "html": "<details class=\"ds-faq\"><summary>¿Qué servicios ofrece RDS?<span aria-hidden=\"true\">＋</span></summary><p>Diseño y desarrollo web, SEO, auditoría y preparación de contenido para búsquedas locales e IA.</p></details>",
+      "css": ".ds-faq { border-top: 1px solid rgb(17 18 23 / 22%); border-bottom: 1px solid rgb(17 18 23 / 22%); color: #111217; } .ds-faq summary { display: flex; min-height: 64px; box-sizing: border-box; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.25rem .2rem; cursor: pointer; font: 700 1.1rem/1.4 Arial, sans-serif; list-style: none; } .ds-faq summary::-webkit-details-marker { display: none; } .ds-faq summary span { color: #0248e6; font-size: 1.4rem; transition: transform .15s ease; } .ds-faq[open] summary span { transform: rotate(45deg); } .ds-faq summary:hover { color: #0248e6; } .ds-faq summary:focus-visible { outline: 3px solid #f65e12; outline-offset: 3px; } .ds-faq summary:active { background: rgb(219 229 255 / 40%); } .ds-faq p { max-width: 780px; margin: 0; padding: 0 .2rem 1.25rem; color: #4d4a45; font: 400 1rem/1.6 Arial, sans-serif; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "El cartel de señales",
+    "overview": "The interface works like a studio wall of signal posters: each surface makes one decision legible before the visitor moves to the next. Large black type, cropped geometric panels, and a narrow palette turn routes, services, and pricing into memorable signs rather than neutral containers.\n\nThe system is editorial and precise. It uses scale, placement, and a small number of strong color changes to establish hierarchy; body copy stays direct and operational. Human portraits interrupt the graphic field selectively, keeping the route system authored rather than corporate.\n\nDepth is mostly flat. Chromatic blocks sit directly on paper or white; selected focal panels, portraits, and the floating WhatsApp control may lift away from the surface. Motion confirms interaction with short vertical shifts while respecting reduced-motion preferences.",
+    "keyCharacteristics": [
+      "Oversized, uppercase headlines with tight tracking and compressed leading.",
+      "Cobalt-blue and orange fields anchored by cream paper and near-black ink.",
+      "Square corners, straight rules, and hard color boundaries.",
+      "Editorial cropping, portrait cutouts, numbered panels, and asterisk marks.",
+      "Flat surfaces with selective elevation and short tactile movement."
+    ],
+    "rules": [
+      {
+        "name": "The Signal Field Rule",
+        "body": "Every composition gets one dominant blue or neutral field; orange is an accent, not a second competing background.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink-on-Paper Rule",
+        "body": "Long reading surfaces stay cream or near-white with ink text. Saturated fields hold short lead copy, headings, or controls.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Voice Rule",
+        "body": "Do not pair another display face with RDS Lato; hierarchy comes from weight, scale, case, and placement.",
+        "section": "typography"
+      },
+      {
+        "name": "The Short-Shout Rule",
+        "body": "Use black uppercase type for headings, labels, and actions, never for paragraphs that require sustained reading.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tight Wall Rule",
+        "body": "Adjacent poster panels should feel assembled on one wall: small gaps, hard edges, and no isolated floating cards.",
+        "section": "layout"
+      },
+      {
+        "name": "The One Decision Per Row Rule",
+        "body": "Keep the dominant title, explanatory copy, and next action in one clear reading path before starting a competing visual field.",
+        "section": "layout"
+      },
+      {
+        "name": "The Selective Lift Rule",
+        "body": "Do not give every card a shadow. Elevation marks a focal object or active interaction; ordinary panels stay flat.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Motion Confirms Rule",
+        "body": "Prefer a 2px-5px vertical shift and short easing over zoom, bounce, or continuous decorative animation.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Cut-Paper Rule",
+        "body": "Prefer clipped, rotated, or overprinted shapes to rounded cards and soft floating containers.",
+        "section": "shapes"
+      },
+      {
+        "name": "The Asterisk Signature Rule",
+        "body": "Treat the asterisk as an RDS sign or punctuation mark, not as a generic bullet everywhere.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do use Signal Blue as the dominant decision field and Signal Orange as the action accent.",
+      "Do keep ordinary panels square with 0px radius and use 999px only for chips, jump links, and the mobile contact control.",
+      "Do use RDS Lato 900 at large sizes with negative tracking for headlines.",
+      "Do alternate cream and bright surfaces to create reading rhythm before adding elevation.",
+      "Do preserve the short 2px-5px interaction lift and reduced-motion fallback.",
+      "Do use portrait cutouts, numbered panels, and asterisks as selective RDS authorship."
+    ],
+    "donts": [
+      "Don't introduce a second display typeface or replace uppercase headings with soft editorial serif conventions.",
+      "Don't turn every card into a rounded, floating container with an ambient shadow.",
+      "Don't use orange as a large background when blue or a neutral field already carries the decision.",
+      "Don't set long paragraphs in black uppercase or use tracking designed for labels on body copy.",
+      "Don't add glassmorphism, glow, gradient text, or decorative blur outside the existing directional imagery treatment.",
+      "Don't repeat the asterisk as a bullet for every list item; reserve it for authored signs and included-feature marks."
+    ]
+  }
+}
